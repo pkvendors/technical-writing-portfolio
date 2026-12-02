@@ -68,7 +68,7 @@ Before using the application, ensure that:
 
 ### 2.2 Log In
 
-![App Customer Management_Login](../images/Customer Management_Login.png)
+![App Customer Management_Login](../images/images/Customer-Management-Login.png)
 
 1. Enter your assigned username.
 2. Enter your password.
