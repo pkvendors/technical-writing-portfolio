@@ -78,6 +78,7 @@ Before using the application, ensure that:
   />
 </p>
 
+![App Customer Management_Login](../images/Customer-Management-Login.png)
 
 1. Enter your assigned username.
 2. Enter your password.
