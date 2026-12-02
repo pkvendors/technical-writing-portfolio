@@ -68,9 +68,15 @@ Before using the application, ensure that:
 
 ### 2.2 Log In
 
+## Application Login Screen
+
 ![App Customer Management_Login](../images/Customer-Management-Login.png)
 <p align="center">
-  <img src="images/customer-Management-Login.png" width="750">
+  <img
+    src="images/Customer-Management-Login.png"
+    alt="Application Login Screen"
+    width="600"
+  />
 </p>
 
 
