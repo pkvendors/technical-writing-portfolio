@@ -70,11 +70,10 @@ Before using the application, ensure that:
 
 ## Application Login Screen
 
-![App Customer Management_Login](../images/Customer-Management-Login.png)
 <p align="center">
   <img
     src="images/Customer-Management-Login.png"
-    alt="Application Login Screen"
+    alt="Customer Management_Login"
     width="600"
   />
 </p>
