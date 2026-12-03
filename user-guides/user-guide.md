@@ -70,15 +70,7 @@ Before using the application, ensure that:
 
 ## Application Login Screen
 
-<p align="center">
-  <img
-    src="images/Customer-Management-Login.png"
-    alt="Customer Management_Login"
-    width="600"
-  />
-</p>
-
-![App Customer Management_Login](../images/Customer-Management-Login.png)
+![App Customer Management_Login1](../images/Customer Management_Login1.png)
 
 1. Enter your assigned username.
 2. Enter your password.
