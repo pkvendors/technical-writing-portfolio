@@ -70,7 +70,7 @@ Before using the application, ensure that:
 
 ## Application Login Screen
 
-![App Customer Management_Login1](../images/Customer Management_Login1.png)
+![App Customer Management_Login1](../images/Customer-Management-Login1.png)
 
 1. Enter your assigned username.
 2. Enter your password.
