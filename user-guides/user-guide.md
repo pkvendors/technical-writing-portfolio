@@ -68,7 +68,7 @@ Before using the application, ensure that:
 
 ### 2.2 Log In
 
-### Application Login Screen
+#### Application Login Screen
 
 ![App Customer Management_Login1](../images/Customer-Management-Login1.png)
 
